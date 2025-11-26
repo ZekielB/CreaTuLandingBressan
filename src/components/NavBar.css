@@ -1,0 +1,20 @@
+* {
+font-family: "Candara";
+box-sizing: border-box;
+}
+
+.nav-contenedor{
+
+width: 100%;
+height: auto;
+background-color: rgb(17, 129, 209);
+position: sticky;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+box-sizing: border-box;
+
+
+
+}

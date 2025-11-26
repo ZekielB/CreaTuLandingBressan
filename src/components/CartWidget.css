@@ -1,0 +1,9 @@
+
+
+.logo1{
+display: flex;
+height: 10vh;
+flex-direction: row;
+justify-content: space-around;
+
+}

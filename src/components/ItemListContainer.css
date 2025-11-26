@@ -1,0 +1,16 @@
+.item-container{
+display: flex;
+height: 50vh;
+flex-direction: column;
+justify-content: center;
+background-color: grey;
+width: 50%;
+
+
+}
+
+.titulo{
+    font-size: 5rem;
+
+
+}
